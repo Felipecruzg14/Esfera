@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Esfera.vcxproj" Id="b57b6d0b-6247-4f90-8700-ba5f11e3484b" />
+</Solution>
